@@ -1,0 +1,20 @@
+-- Configurar usuario --
+git config --global user.name "TuNombre"
+git config --global user.email "tu@email.com"
+
+-- Inicializar y Clonar --
+git init
+git clone https://github.com/TomasSKc/YuscuPromos.git
+
+-- Comandos básicos --
+git status
+git add .
+git commit -m "Mensaje del commit"
+git push origin main
+git pull origin main
+git restore nombre_archivo.txt
+
+-- Manejo de ramas --
+git checkout -b mi-rama
+git checkout main
+git push origin mi-rama
