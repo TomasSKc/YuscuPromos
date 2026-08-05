@@ -1,1 +1,1 @@
-Texto totalmente diferente desde rama B
+Texto desde rama A
